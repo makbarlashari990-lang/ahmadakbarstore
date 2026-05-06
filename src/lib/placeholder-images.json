@@ -1,0 +1,88 @@
+{
+  "placeholderImages": [
+    {
+      "id": "hero-main",
+      "description": "Premium living room essentials",
+      "imageUrl": "https://picsum.photos/seed/premium-living/1920/1080",
+      "imageHint": "premium interior"
+    },
+    {
+      "id": "kitchen-cat",
+      "description": "Modern kitchen tools",
+      "imageUrl": "https://picsum.photos/seed/kitchen-tools/600/600",
+      "imageHint": "modern kitchen"
+    },
+    {
+      "id": "decor-cat",
+      "description": "Elegant home decor",
+      "imageUrl": "https://picsum.photos/seed/decor/600/600",
+      "imageHint": "home decor"
+    },
+    {
+      "id": "gadget-cat",
+      "description": "Sleek home gadgets",
+      "imageUrl": "https://picsum.photos/seed/gadget/600/600",
+      "imageHint": "tech gadgets"
+    },
+    {
+      "id": "organizer-cat",
+      "description": "Smart home organizers",
+      "imageUrl": "https://picsum.photos/seed/organizer/600/600",
+      "imageHint": "home organization"
+    },
+    {
+      "id": "prod-1",
+      "description": "Golden Kitchen Set",
+      "imageUrl": "https://picsum.photos/seed/p1/500/500",
+      "imageHint": "golden kitchen"
+    },
+    {
+      "id": "prod-2",
+      "description": "Smart LED Mirror",
+      "imageUrl": "https://picsum.photos/seed/p2/500/500",
+      "imageHint": "led mirror"
+    },
+    {
+      "id": "prod-3",
+      "description": "Luxe Velvet Cushion",
+      "imageUrl": "https://picsum.photos/seed/p3/500/500",
+      "imageHint": "velvet pillow"
+    },
+    {
+      "id": "prod-4",
+      "description": "Minimalist Desk Lamp",
+      "imageUrl": "https://picsum.photos/seed/p4/500/500",
+      "imageHint": "minimalist lamp"
+    },
+    {
+      "id": "prod-5",
+      "description": "Premium Mug for Customization",
+      "imageUrl": "https://picsum.photos/seed/p5/500/500",
+      "imageHint": "white mug"
+    },
+    {
+      "id": "prod-6",
+      "description": "Golden Kitchen Scale",
+      "imageUrl": "https://picsum.photos/seed/k2/500/500",
+      "imageHint": "kitchen scale"
+    },
+    {
+      "id": "prod-7",
+      "description": "Self-Watering Luxe Planter",
+      "imageUrl": "https://picsum.photos/seed/d2/500/500",
+      "imageHint": "luxe planter"
+    },
+    {
+      "id": "prod-8",
+      "description": "UV Sterilizer Box",
+      "imageUrl": "https://picsum.photos/seed/g2/500/500",
+      "imageHint": "uv sterilizer"
+    },
+    {
+      "id": "rev-1",
+      "description": "Satisfied customer photo",
+      "imageUrl": "https://picsum.photos/seed/rev1/200/200",
+      "imageHint": "happy customer"
+    }
+  ]
+}
